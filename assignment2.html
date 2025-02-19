@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 2</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="a2.css">
+  <script defer src="a2-lib.js"></script>
+  <!-- 
+      
+    DO NOT LINK YOUR index.js IN THIS FILE, IT WILL BE LOADED AUTOMATICALLY FOR YOU BY a2-lib.js
+    
+  -->
+</head>
+<body>
+  <!--
+    Your solution must:
+
+    Create three variables (these variables can be named whatever you like). Each of the three variables will store the value of one of the randomly generated dice on the page. 
+    
+    Retrieve the values of the dice by first getting a reference to the relevant elements (use document.getElementById) and reading the data-value property
+    * Note: use .dataset.value to read the value (see a2-lib.js for an example)
+
+    Check if the sum of the three values equals the guess you entered when the page loaded (the number you entered will be available via a variable called 'guess' that is already created for you), and populate the .innerHTML (https://developer.mozilla.org/en-US/docs/Web/API/Element/innerHTML) of the div with id 'results' with:
+      a) The number that was guessed
+      b) The actual result
+      c) An appropriate win/loss message
+
+    * Note: do not create your own 'guess' variable! The a2-lib.js file has already declared a variable named 'guess' and will contain a value you can read directly in your script
+
+    Finally, in the if statement you have already added, do the following:
+      if the guess is correct, add class 'win' to the element with id 'results'
+      if the guess is incorrect, add class 'lose' to the element with id 'results'
+      
+      * Use the element's .classList array to add one of the above classes*
+  -->
+  <!--
+
+    Optional (for an additional challenge):
+
+    Rather than using document.getElementById to retrieve the values, use document.getElementsByClassName and loop through the resulting array of elements to calculate the sum of the dice
+
+  -->
+  <h1>Guess a Number</h1>
+  <main>
+    <div id="dice">
+      <img class="die" id="die1" src="">
+      <img class="die" id="die2" src="">
+      <img class="die" id="die3" src="">
+    </div>
+    <div id="results">
+    </div>
+  </main>
+  <small>Dice by Deemak Daksina from NounProject.com</small>
+</body>
+</html>
